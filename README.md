@@ -321,6 +321,7 @@
 * [蛙蛙工具-字母大小写转换](https://www.iamwawa.cn/daxiaoxie.html) / [Convert Case](https://convertcase.net/)
 * [Squoosh](https://squoosh.app/) / [TinyPNG](https://tinypng.com/)
 * [WordCounter (字符检测)](https://wordcounter.net/)
+* [Text Tool Shed](https://texttoolshed.com/) — 免费的在线文字处理工具，包括字数统计、文本对比和粘贴文本清理，均在浏览器中运行。
 </details>
 
 <details><summary><b>🔧 工具集合站 & 辅助工具</b></summary>
