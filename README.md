@@ -202,6 +202,7 @@
 </details>
 
 <details><summary><b>🎬 AI 视频、动画与数字人生成</b> <i>(点击展开 30+ 视频工具)</i></summary>
+* [LobbyClip](https://www.lobbyclip.com/zh/) - 两张照片生成双人短视频，$4.99 起一次性购买；限时段一次视频试用，独立图片排版及 PNG 下载免费。
 
 * [Runway](https://runwayml.com/) / [Pika](https://pika.art/) / [可灵AI (Kling)](https://klingai.kuaishou.com/) / [海螺AI (Hailuo)](https://hailuoai.video/) / [Vidu AI](https://www.vidu.com/zh) / [即梦AI (Jimeng)](https://jimeng.jianying.com/) / [Luma Dream Machine](https://lumalabs.ai/dream-machine) / [Viggle AI](https://viggle.ai/)
 * [HeyGen](https://www.heygen.com/) / [Synthesia](https://www.synthesia.io/) / [D-ID](https://www.d-id.com/) / [DeepBrain AI](https://www.deepbrain.io/) / [Hour One](https://www.hourone.ai/) / [蝉镜](https://www.chanjing.cc/) / [Elai.io](https://elai.io/) / [Voki](https://www.voki.com/)
